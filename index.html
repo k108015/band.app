@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>バンド練習管理アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎸 バンド練習管理</h1>
+
+  <div class="input-area">
+    <input type="text" id="songInput" placeholder="曲名を入力">
+    <input type="text" id="memberInput" placeholder="担当（例：Gt, Ba）">
+    <input type="text" id="memoInput" placeholder="メモ">
+    <button onclick="addSong()">追加</button>
+  </div>
+
+  <ul id="songList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
